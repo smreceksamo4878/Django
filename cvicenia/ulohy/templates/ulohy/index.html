@@ -1,0 +1,13 @@
+{%extends "ulohy/base.html"%}
+{%block titulok%} index {%endblock%}
+{%block obsah%}
+<h1>moje cvicenia</h1>
+<ul>
+    <li><a href="{% url 'pozdrav' %}">pozdrav</a></li>
+    <li><a href="{% url 'sucet' %}">sucet</a></li>
+    <li><a href="{% url 'obdlznik' %}">obdlznik</a></li>
+    <li><a href="{% url 'o_mne' %}">o mne</a></li>
+    <li><a href="{% url 'kalkulacka' %}">kalkulacka</a></li>
+    <li><a href="{% url 'rozvrh' %}">nasta gay</a></li>
+</ul>
+{%endblock%}

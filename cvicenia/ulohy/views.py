@@ -7,7 +7,7 @@ def o_mne(request):
     kontext = {
         "meno": "samo",
         "vek": 18,
-        "zaluby": ["oliver♥", "zas oliver"],
+        "zaluby": ["oliver♥", "zas oliver", "cernosky"],
     }
     return render(request, "ulohy/o_mne.html", kontext)
 
@@ -60,3 +60,6 @@ def obdlznik(request):
         obvod = round(2*(num1 + num2), 2)
 
     return render(request, "ulohy/obdlznik.html", {"obsah": obsah, "obvod": obvod})
+
+def index(request):
+    return render(request, "ulohy/index.html")

@@ -1,3 +1,6 @@
+{%extends "ulohy/base.html"%}
+{%block titulok%} pozdrav {%endblock%}
+{%block obsah%}
 <h1>pozdrav</h1>
 <form action="" method="get">
     <label for="meno"> meno:
@@ -8,3 +11,4 @@
 {% if meno %}
     <p>zdar, {{ meno }}</p>
 {% endif %}
+{%endblock%}

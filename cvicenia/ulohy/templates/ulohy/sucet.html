@@ -1,3 +1,6 @@
+{%extends "ulohy/base.html"%}
+{%block titulok%} sucet {%endblock%}
+{%block obsah%}
 <h1>sucet 2 cisel</h1>
 <form action="" method="post">
     {% csrf_token %}
@@ -7,5 +10,9 @@
 </form>
 
 {% if ans %}
-    <p>vysledok: {{ ans }}</p>
+    <div class="alert alert-success mt-3" role="alert">
+        vysledok: {{ ans }}
+    </div>
+    
 {% endif %}
+{%endblock%}

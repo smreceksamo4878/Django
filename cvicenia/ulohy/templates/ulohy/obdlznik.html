@@ -1,3 +1,6 @@
+{%extends "ulohy/base.html"%}
+{%block titulok%} obdlznik {%endblock%}
+{%block obsah%}
 <h1>obsah a obvod obdlznika</h1>
 <form action="" method="post">
     {% csrf_token %}
@@ -10,3 +13,4 @@
     <p>obsah: {{ obsah }}</p>
     <p>obvod: {{ obvod }}</p>
 {% endif %}
+{%endblock%}
