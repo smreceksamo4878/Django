@@ -1,3 +1,6 @@
+{%extends "domace/base.html"%}
+{%block titulok%} teplota {%endblock%}
+{%block obsah%}
 <form action="" method="post">
     {% csrf_token %}
     <label for="">zadaj teplotu na prepocet:<input type="text" name="tep"></label><br>
@@ -5,9 +8,12 @@
         <option value="c>f">°C → °F</option>
         <option value="f>c">°F → °C</option>
     </select><br>
-    <button>spocitaj</button>
+    <button class="btn btn-primary">spocitaj</button>
 </form>
 
 {% if ans %}
-    <p>vysledok: {{ ans }}</p>
+    <div class="alert alert-success mt-3" role="alert">
+        vysledok: {{ ans }}
+    </div>
 {% endif %}
+{% endblock %}

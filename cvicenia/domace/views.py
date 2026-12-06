@@ -27,3 +27,7 @@ def du3_teplota(request):
             ans = str(round((tep - 32) * 5 / 9, 1)) + " °C"
 
     return render(request, 'domace/du3_teplota.html', {'ans': ans})
+
+
+def du_index(request):
+    return render(request, "domace/du_index.html")

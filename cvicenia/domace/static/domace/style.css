@@ -1,0 +1,9 @@
+body {
+    background-color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    color: rgb(65, 3, 94);
+    border-bottom: 3px, solid, black;
+}

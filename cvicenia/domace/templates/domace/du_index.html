@@ -1,0 +1,10 @@
+{%extends "domace/base.html"%}
+{%block titulok%} du_index {%endblock%}
+{%block obsah%}
+<h1>moje domace ulohy</h1>
+<ul>
+    <li><a href="{% url 'du2_' %}">du2_</a></li>
+    <li><a href="{% url 'du3_teplota' %}">teplota</a></li>
+    <li><a href="{% url 'o_mne' %}">o mne</a></li>
+</ul>
+{%endblock%}
