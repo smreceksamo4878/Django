@@ -9,6 +9,9 @@
         <option value="+">+</option>
         <option value="-">-</option>
         <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+        <option value="//">//</option>
     </select>
     <label for="num2"> <input type="number" name="num2" id="num2" required> </label>
     <button>spocitaj</button>
@@ -16,5 +19,9 @@
 
 {% if ans != None %}
     <p>vysledok: {{ ans }}</p>
+{% endif %}
+
+{% if error %}
+    <p>{{ error }}</p>
 {% endif %}
 {%endblock%}
